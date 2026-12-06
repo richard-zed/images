@@ -1,0 +1,1 @@
+Read and use the justfile for minimal docker images using moss. moss:chroot requires a bind mount and the env var $CHROOT_DIR set pointing to the bind mount location on the host system. I haven't actually confirmed moss:minimal, but I actually it could or should using VFS, Podman's rootfs option, or turning into VM or perhaps bootc images.
