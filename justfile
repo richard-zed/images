@@ -1,5 +1,4 @@
-default:
-    help
+_default: help
     @just --list
 
 # Important information.
